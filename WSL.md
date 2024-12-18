@@ -15,7 +15,7 @@ wsl --import Ubuntu-24.04-LTS-Copied Ubuntu-24.04-LTS-Copied　ubuntu-22.04_tf_n
 tf-nightly_2.18.0.dev20240811が入っているWSLの起動方法
 
 ```
-wsl -d Ubuntu-24.04-LTS-Copied -u kyakuno
+wsl -d Ubuntu-24.04-Copied -u kyakuno
 ```
 
 ## モデルエクスポート
