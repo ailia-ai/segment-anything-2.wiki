@@ -21,4 +21,6 @@ wsl -d Ubuntu-22.04-Copied -u kyakuno
 ## モデルエクスポート
 
 ```
+cd /mnt/c/Users/kyakuno/Desktop/segment-anything-2/
+python3 export_image_predictor.py --image_size 512 --framework tflite
 ```
